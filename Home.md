@@ -2,10 +2,10 @@
 ## Student ID: {21924162}
 
 
-## Course: {Student Course}
+## Course: CO452 
 I love computers and its science so that's why I chose "artificial intelligence". I also like web development HTML,CSS, JavaScript.
 
-## CO452 Lesson : {Fri 13:00 Derek}
+## CO452 Lesson : My Projects Links
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/tree/master/app211-enrollments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()

@@ -1,12 +1,9 @@
 # Student Name: Muhammad Shakeel
 ## Student ID: {21924162}
 
-[Markdown Guide](https://www.markdownguide.org/getting-started/)
-
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: {Student Course}
-A paragraph of your interests in computing and why you enrolled in your course
+I love computers and its science so that's why I chose "artificial intelligence". I also like web development HTML,CSS, JavaScript.
 
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/tree/master/app211-enrollments)   

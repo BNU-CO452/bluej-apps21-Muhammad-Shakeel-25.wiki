@@ -95,8 +95,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1.This application has no user interface.
+2.In this application, you can add multiple modules into a single course class.
+3.only four modules can be added to this application.
+4.Student can only add one course.
+5.Application can Calculate an average grade.

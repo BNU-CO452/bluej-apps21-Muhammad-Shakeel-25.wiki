@@ -99,7 +99,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 2.In this application, you can add multiple modules into a single course class.
 
-3.only four modules can be added to this application.
+3.Only four modules can be added to this application.
 
 4.Student can only add one course.
 

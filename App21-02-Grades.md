@@ -61,7 +61,7 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
-
+![Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app212-grades/tests/test1.JPG)
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
@@ -75,13 +75,13 @@ Code needs to be added to:-
 6. Print out the Student Transcript with four grades.
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
-
+![Testing Stage 2](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app212-grades/tests/test2.JPG)
 ## Data Validation Testing
 
 1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
 2. Test what happens if a mark is set over 100 and less than zero.
 3. Test what happens if a 5th module is added.
-
+![Testing Stage 3](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app212-grades/tests/test3.JPG)
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 

@@ -3,6 +3,7 @@
 The applications is used to keep track of the quantity of a set of products that are bought and sold.  
 Each product must contain a name, and id and the quantity currently in stock.
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app213-products/tests/Test1.JPG)
+[Basic Test](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app213-products/tests/test1.txt)     
 ## Basic Requirements
 
 The application must simulate the following features

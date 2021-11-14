@@ -49,7 +49,7 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
+
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app213-products/tests/Test2.JPG)
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app213-products/tests/Test2-1.JPG)
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app213-products/tests/test2.txt)  

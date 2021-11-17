@@ -77,8 +77,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The program have no user interface.
+2. Only usable until you turn it off, then you have to start from start.
+3. Products do not have price.
+4. One person can use in one machine.
+5. The user can buy unlimited items as there is no cap on how much item a person can buy.

@@ -86,8 +86,8 @@ Right click on image and click open in new tab to view in HD Resolution.
 | 04 | Add Product | "add", existing ID | Error Message | Product already exist | Error message shown |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product removed from list | Removed product based on ID |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error message | Error message saying ID doesn't exist |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Buy stock based on input amount | User enters the amount they would like to buy  |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Sell stock based on input amount | User enters the amount they would like to sell |
+| 07 | Buy Product | "buy", id = 100, amount = 6 | Stock increased by 6 | Buy stock based on input amount | User enters the amount they would like to buy  |
+| 08 | Sell Product | "sell", id = 100, amount = 6 | Stock decreased by 6 | Sell stock based on input amount | User enters the amount they would like to sell |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | can search for a product | based on id and name  |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List all products low in stock  | All products below 5 |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Restock all products | Restocks all products below 3 and increases it by 10 |

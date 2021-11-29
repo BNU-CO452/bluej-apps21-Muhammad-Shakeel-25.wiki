@@ -106,5 +106,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Needs to have a server or database where product levels can be stored, making sure that new products can be scanned in and out.
-2. The interface is very basic and doesn't meet industry standards, adding a way to edit the graphics of the interface to meet amazons colour scheme. 
+1. Needs to have a server or database where products information can be stored.
+2. Add (GUI) graphical user interface so it looks like amazon. 

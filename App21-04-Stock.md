@@ -70,6 +70,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must replace this UML diagram with their own class diagram!*
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app214-stock/test/uml-page-001.jpg)   
+Right click on image and click open in new tab to view in HD Resolution.
+
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -81,7 +83,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 01 | Print products | "print" | 10 Products printed | 10 Products printed in-app | Application prints 10 products from stock demo |
 | 02 | Quit App | "quit" | Application ends | Application stops working | Application shut down |
 | 03 | Add Product | "add", new ID and name | Product added | Added a new product | Base on id and name |
-| 04 | Add Product | "add", existing ID | Error Message | // | //  |
+| 04 | Add Product | "add", existing ID | Error Message | Product already exist | Error message shown |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product removed from list | Removed product based on ID |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error message | Error message saying ID doesn't exist |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Buy stock based on input amount | User enters the amount they would like to buy  |

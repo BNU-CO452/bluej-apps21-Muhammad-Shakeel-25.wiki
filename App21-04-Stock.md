@@ -108,4 +108,5 @@ Right click on image and click open in new tab to view in HD Resolution.
 1. Needs to have a server or database where products information can be stored.
 2. Add (GUI) graphical user interface so it looks like amazon. 
 3. Needs to have a server or database so that multiple user can use the application at a time. 
-4. There should be no limit on how much stock is stored.
+4. There should be no limit on how much stock is stored. 
+5. A search method for type of product (e.g. phones, laptops, desktops)

@@ -107,3 +107,4 @@ Right click on image and click open in new tab to view in HD Resolution.
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 1. Needs to have a server or database where products information can be stored.
 2. Add (GUI) graphical user interface so it looks like amazon. 
+3. Needs to have a server or database so that multiple user can use the application at a time.

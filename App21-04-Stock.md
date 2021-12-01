@@ -96,11 +96,9 @@ Right click on image and click open in new tab to view in HD Resolution.
 
 
 
-[Tests Main Requirements.txt](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app214-stock/test/01.txt)   
+[Tests 1 to 10.txt](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app214-stock/test/01.txt)
 
-[Tests 1 to 10.txt]()
-
-[Tests 11.txt](t)  
+[Tests 11.txt](https://github.com/BNU-CO452/bluej-apps21-Muhammad-Shakeel-25/blob/master/app214-stock/test/01.txt)  
 
 
 ## Evaluation (10  Marks)
